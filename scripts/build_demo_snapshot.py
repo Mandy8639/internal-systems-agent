@@ -52,9 +52,7 @@ def build_snapshot() -> dict:
             }
         )
     runbook = assemble(RUNBOOK_ASSIST_CONFIG)
-    ctx = runbook.run(
-        "What happens when a severity 1 incident is declared?", approved=True
-    )
+    ctx = runbook.run("What happens when a severity 1 incident is declared?", approved=True)
     qa = assemble(KNOWLEDGE_QA_CONFIG)
     return {
         "original_eval": _report("eval"),
