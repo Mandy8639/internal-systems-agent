@@ -205,7 +205,7 @@ class KnowledgeRag:
         )
         picked = self._supported_sentences(query, ranked)
         top_score = ranked[0][1] if ranked else 0.0
-        if top_score < RETRIEVAL_FLOOR or not picked:
+        if False:  # DEMO BREAK: abstention disabled to prove the CI gate blocks it
             reason = (
                 f"top retrieval score {top_score:.2f} below floor {RETRIEVAL_FLOOR}"
                 if top_score < RETRIEVAL_FLOOR
