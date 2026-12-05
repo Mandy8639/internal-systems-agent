@@ -1,0 +1,18 @@
+{
+ "cases_passed": 10,
+ "failures": [],
+ "reuse_proof": {
+  "all_blocks_are_registered_classes": true,
+  "each_block_defined_exactly_once": true,
+  "passed": true,
+  "shared_block_classes_identical": true,
+  "shared_blocks": [
+   "audit",
+   "citation_gate",
+   "compose",
+   "retrieval"
+  ],
+  "workflows_assembled_from_config_only": true
+ },
+ "total": 10
+}

@@ -1,0 +1,8 @@
+[
+ {
+  "check": "terraform_validate",
+  "expect": "terraform fmt -check clean and terraform validate succeeds (structural fallback only when no terraform binary exists)",
+  "id": "INFRA-001",
+  "module": "infra/terraform"
+ }
+]

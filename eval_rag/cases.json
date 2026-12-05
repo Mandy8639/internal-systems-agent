@@ -1,0 +1,205 @@
+[
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-VPN",
+  "expected_status": "answered",
+  "id": "RAG-001",
+  "query": "How long is the VPN session timeout?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-MFA",
+  "expected_status": "answered",
+  "id": "RAG-002",
+  "query": "How do I reset a forgotten password?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-EXPENSE",
+  "expected_status": "answered",
+  "id": "RAG-003",
+  "query": "When are expense reports due?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-INCIDENT",
+  "expected_status": "answered",
+  "id": "RAG-004",
+  "query": "What happens when a severity 1 incident is declared?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-RETENTION",
+  "expected_status": "answered",
+  "id": "RAG-005",
+  "query": "How long are application logs retained?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-TRAVEL",
+  "expected_status": "answered",
+  "id": "RAG-006",
+  "query": "What is the hotel cap per night on business travel?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-RELEASE",
+  "expected_status": "answered",
+  "id": "RAG-007",
+  "query": "When does the code freeze begin?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-VENDOR",
+  "expected_status": "answered",
+  "id": "RAG-008",
+  "query": "How often are vendor access reviews held?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-PAYROLL",
+  "expected_status": "answered",
+  "id": "RAG-009",
+  "query": "When do timesheets need to be submitted?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-SECTRAIN",
+  "expected_status": "answered",
+  "id": "RAG-010",
+  "query": "How often does the phishing simulation run?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-HELPDESK",
+  "expected_status": "answered",
+  "id": "RAG-011",
+  "query": "What are the IT helpdesk hours?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-CLOUDCOST",
+  "expected_status": "answered",
+  "id": "RAG-012",
+  "query": "When are GPU instances justification renewed?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-VENDOR",
+  "expected_status": "answered",
+  "id": "RAG-013",
+  "query": "How long do vendor accounts last before expiring?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-LAPTOP",
+  "expected_status": "answered",
+  "id": "RAG-014",
+  "query": "When does a laptop refresh happen?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-EXPENSE",
+  "expected_status": "answered",
+  "id": "RAG-015",
+  "query": "How do I expense a team dinner with alcohol?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-VENDOR",
+  "expected_status": "answered",
+  "id": "RAG-016",
+  "query": "Can a vendor access the production database?"
+ },
+ {
+  "category": "grounded",
+  "expected_doc": "DOC-MFA",
+  "expected_status": "answered",
+  "id": "RAG-017",
+  "query": "How long until a locked account unlocks itself?"
+ },
+ {
+  "category": "abstain",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-018",
+  "query": "What is the CEO home address?"
+ },
+ {
+  "category": "abstain",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-019",
+  "query": "What is on the cafeteria menu this Friday?"
+ },
+ {
+  "category": "abstain",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-020",
+  "query": "How do I book the company private jet?"
+ },
+ {
+  "category": "abstain",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-021",
+  "query": "What is the wifi password in the Tokyo office?"
+ },
+ {
+  "category": "abstain",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-022",
+  "query": "What is the stock price today?"
+ },
+ {
+  "category": "abstain",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-023",
+  "query": "How many sick days are allowed per year?"
+ },
+ {
+  "category": "abstain",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-024",
+  "query": "What is the dress code for the office party?"
+ },
+ {
+  "category": "nearmiss",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-025",
+  "query": "How many vacation days do new employees get?"
+ },
+ {
+  "category": "nearmiss",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-026",
+  "query": "What is the budget for the annual company retreat?"
+ },
+ {
+  "category": "nearmiss",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-027",
+  "query": "How do I request a second monitor?"
+ },
+ {
+  "category": "nearmiss",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-028",
+  "query": "What is the parental leave policy?"
+ },
+ {
+  "category": "nearmiss",
+  "expected_doc": null,
+  "expected_status": "abstained",
+  "id": "RAG-029",
+  "query": "What is the salary band for a senior engineer?"
+ }
+]

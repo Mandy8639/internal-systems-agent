@@ -1,0 +1,17 @@
+{
+ "abstention": "12/12",
+ "baseline_answered_when_should_abstain": 12,
+ "baseline_grounded": "16/17",
+ "citation_support": "22/22",
+ "failures": [],
+ "grounded": "17/17",
+ "observability": {
+  "mean_latency_ms": 34.903,
+  "runs": 29,
+  "total_cost_usd": 0.002904,
+  "total_input_tokens": 474,
+  "total_output_tokens": 486
+ },
+ "total": 29,
+ "trace_completeness": "29/29"
+}

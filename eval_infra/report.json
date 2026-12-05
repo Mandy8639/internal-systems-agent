@@ -1,0 +1,7 @@
+{
+ "cases_passed": 1,
+ "detail": "terraform fmt -check clean; terraform validate succeeded",
+ "failures": [],
+ "mode": "terraform",
+ "total": 1
+}

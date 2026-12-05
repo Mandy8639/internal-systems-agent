@@ -6,6 +6,7 @@ on:
 
 jobs:
   test:
+    name: Tests and lint
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,5 +24,44 @@ jobs:
         run: ruff format --check .
       - name: Tests
         run: pytest -q
-      - name: Stub eval re-run
-        run: python eval/run_eval.py
+
+  eval-gate:
+    name: Frozen eval gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+      - name: Frozen eval gate (48-case + RAG + components)
+        run: |
+          python eval/run_eval.py
+          python eval_rag/run_eval.py
+          python eval_components/run_eval.py
+
+  terraform:
+    name: Terraform starter module
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
+      - name: Terraform fmt check
+        run: terraform fmt -check -diff
+        working-directory: infra/terraform
+      - name: Terraform init
+        run: terraform init -backend=false -no-color
+        working-directory: infra/terraform
+      - name: Terraform validate
+        run: terraform validate -no-color
+        working-directory: infra/terraform
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Frozen IaC eval (terraform validate case)
+        run: python eval_infra/run_eval.py
